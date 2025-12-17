@@ -26,8 +26,8 @@
 </td>
 <td align="center" width="20%">
 <img src="https://img.icons8.com/color/96/000000/innovation.png"/>
-<br><strong>SIH 25&24</strong>
-<br><sub>National Finalist</sub>
+<br><strong>SIH 25</strong>
+<br><sub>Winner 🏆</sub>
 </td>
 <td align="center" width="20%">
 <img src="https://img.icons8.com/color/96/000000/company.png"/>
