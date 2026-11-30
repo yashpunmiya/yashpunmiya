@@ -16,7 +16,7 @@
 <tr>
 <td align="center" width="20%">
 <img src="https://img.icons8.com/color/96/000000/trophy.png"/>
-<br><strong>8x Winner</strong>
+<br><strong>10x Winner</strong>
 <br><sub>Hackathon Champion</sub>
 </td>
 <td align="center" width="20%">
